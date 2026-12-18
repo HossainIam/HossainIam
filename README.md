@@ -7,7 +7,6 @@ Finance professional with about two years of experience at a securities firm in 
 and market research. I apply Python and data analytics to financial statement analysis,
 performance measurement and valuation.
 
-Open to **Werkstudent and internship** positions in financial and data analysis.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mdfarhad-hossain/)
 [![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~013a632b59a01b5a55?mp_source=share)
