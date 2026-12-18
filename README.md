@@ -1,15 +1,15 @@
-# Hi, I'm Farhad 👋
+# Hi, I'm Farhad 🐂
 
 **Finance professional exploring AI/ML and data-driven applications.**
 MSc student in Artificial Intelligence & Data Analytics at **HNU (Neu-Ulm University
 of Applied Sciences)**, with a BBA in Finance and about 2 years of experience at a
 securities firm (credit compliance and market research).
 
-💼 Open to **Werkstudent / internship** roles in financial analysis and data analytics in Germany.
+👨🏽‍💻 Open to **Werkstudent / internship** roles in financial analysis and data analytics in Germany.
 
 ---
 
-## 📊 Projects
+## Projects
 
 | Project | What it shows | Tools |
 |---|---|---|
@@ -21,7 +21,7 @@ securities firm (credit compliance and market research).
 
 ---
 
-## 🛠️ Skills
+## ᐖ Skills
 
 **Finance:** financial statement analysis, ratio analysis, return and risk analysis  
 **Programming & data:** Python (pandas, NumPy, Matplotlib, yfinance), SQL, Jupyter, Git & GitHub  
@@ -29,7 +29,7 @@ securities firm (credit compliance and market research).
 
 ---
 
-## 🎓 Certifications
+## Certifications
 - Python and Statistics for Financial Analysis (HKUST, Coursera)
 - Power BI Fundamentals (Corporate Finance Institute, Coursera)
 - Exploratory Data Analysis for Machine Learning (IBM, Coursera)
