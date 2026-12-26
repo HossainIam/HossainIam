@@ -20,7 +20,7 @@ performance measurement and valuation.
 |---|---|---|
 | [DAX Stock Performance Analysis](https://github.com/HossainIam/01-dax-stock-performance-analysis) | SAP, Siemens and Allianz vs. the DAX, 2021–2026 | Total return, CAGR, annualised volatility |
 | [Financial Ratio Analysis of DAX Car Makers](https://github.com/HossainIam/02-dax-company-ratio-analysis.git) | Mercedes-Benz vs. BMW and Volkswagen, 2022–2025 | Liquidity, solvency, profitability, efficiency, coverage and market ratios |
-| [Retail Customer Clustering](https://github.com/HossainIam/Retail_Customer_Clustering) | 4,372 customers, online retail data | K-means and K-means++ from scratch, RFM segmentation |
+
 
 **Planned:** portfolio risk analysis · DCF valuation · stock price forecasting
 
